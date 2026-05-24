@@ -1,0 +1,6 @@
+{
+  "name": "AERO PREDICTOR X",
+  "description": "Aplicativo premium de simulação de inteligência artificial aeroespacial e análise de voos ultra-futuristas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
